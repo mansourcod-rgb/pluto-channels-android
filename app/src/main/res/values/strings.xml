@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pluto Channels</string>
+    <string name="service_channel_name">Pluto Proxy Server</string>
+    <string name="service_channel_desc">Local M3U, EPG and smart multi-tuner proxy server</string>
+</resources>
